@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shape Calculator</string>
+
+    <string name="title_home_tx">اختر الشكل الذي تريد حسابه</string>
+    <string name="rectangle_tx">المستطيل </string>
+    <string name="triangle_tx">المثلث</string>
+    <string name="width_tx">العرض</string>
+    <string name="height_tx">الطول</string>
+    <string name="result_tx">الناتج</string>
+    <string name="rise_tx">الارتفاع</string>
+    <string name="base_tx">القاعدة</string>
+    <string name="calculate_tx">حساب المساحة </string>
+    <string name="titleRectangle_tx">احسب مساحة المربع</string>
+    <string name="titleTriangle_tx">احسب مساحة المثلث</string>
+</resources>

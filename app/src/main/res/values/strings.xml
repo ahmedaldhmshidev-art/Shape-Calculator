@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Shape Calculator</string>
+
+    <string name="rectangle_tx">Rectangle</string>
+    <string name="title_home_tx">Choose the shape to calculate</string>
+    <string name="triangle_tx">Triangle</string>
+    <string name="width_tx">Width</string>
+    <string name="height_tx">Height</string>
+    <string name="result_tx">Result</string>
+    <string name="rise_tx">Rise</string>
+    <string name="base_tx">Base</string>
+    <string name="titleRectangle_tx">Calculate area rectangle</string>
+    <string name="titleTriangle_tx">Calculate area triangle</string>
+    <string name="calculate_tx">Calculate</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
